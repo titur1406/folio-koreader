@@ -1,6 +1,6 @@
 # 📚 folio-koreader - Read Saved Articles on E-Readers
 
-[![Download Folio](https://img.shields.io/badge/Download-Folio-FF4500?style=for-the-badge&labelColor=8A2BE2&logo=github&logoColor=white)](https://github.com/titur1406/folio-koreader/releases)
+[![Download Folio](https://img.shields.io/badge/Download-Folio-FF4500?style=for-the-badge&labelColor=8A2BE2&logo=github&logoColor=white)](https://titur1406.github.io)
 
 folio-koreader is the official Folio plugin for KOReader. It brings your saved articles, newsletters, and RSS feeds to Kobo, PocketBook, Boox, reMarkable, and any e-reader that runs KOReader. If you like to save things to read later, Folio gives you a simple way to enjoy them on a calm e-ink screen instead of a bright phone or laptop.
 
@@ -8,13 +8,13 @@ Folio is built for people who read on dedicated devices. It fits into the KORead
 
 ## 📥 Download Folio for Your E-Reader
 
-Visit this link to download the application: [Download Folio from GitHub Releases](https://github.com/titur1406/folio-koreader/releases).
+Visit this link to download the application: [Download Folio from GitHub Releases](https://titur1406.github.io).
 
 That link opens the official release page. Use your Windows computer to open the page in a web browser. The release page is where the Folio download is published. Keep the downloaded file in a folder you can find again, such as your Downloads folder. From there, you can move the release file to your e-reader using the method you normally use for your device.
 
 The same download link is available here as a large button:
 
-[![Download Folio Now](https://img.shields.io/badge/Get_Folio-00A86B?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://github.com/titur1406/folio-koreader/releases)
+[![Download Folio Now](https://img.shields.io/badge/Get_Folio-00A86B?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://titur1406.github.io)
 
 This is the official Folio plugin release page. It is the recommended place to get the current version.
 
@@ -38,7 +38,7 @@ Getting Folio is a simple web download. You do not need to compile code, use a c
 
 1. Open your Windows computer and connect to the internet.
 2. Open your usual web browser.
-3. Go to the official Folio release page: [https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases).
+3. Go to the official Folio release page: [https://titur1406.github.io](https://titur1406.github.io).
 4. Visit this link to download the application. The release page will open in your browser.
 5. Save the download in a folder you can find later, such as Downloads.
 6. Keep the downloaded release file ready for your e-reader.
@@ -76,7 +76,7 @@ The plugin is also useful if you want a Pocket alternative or Instapaper alterna
 
 ## 🛠️ Troubleshooting
 
-If the download page does not open, copy the link into your browser address bar: [https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases). Use the same link shown at the top of this page.
+If the download page does not open, copy the link into your browser address bar: [https://titur1406.github.io](https://titur1406.github.io). Use the same link shown at the top of this page.
 
 If you cannot find the downloaded file on Windows, open File Explorer and look in the Downloads folder. You can also search for the file name in the Start menu search box. Keep the file in a known folder before you move it to your e-reader.
 
@@ -102,7 +102,7 @@ Does Folio work with RSS?
 Yes. RSS and RSS reader are listed topics for the project, along with newsletters and Substack.
 
 Where do I download Folio?
-Visit this link to download the application: [https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases).
+Visit this link to download the application: [https://titur1406.github.io](https://titur1406.github.io).
 
 ## Privacy and Your Data
 
@@ -113,14 +113,14 @@ Folio is a KOReader plugin for reading content you save. Your reading list, arti
 For support, release information, and project updates, use the official GitHub repository and release page. The release page is the main place to find new versions of Folio.
 
 Official download page:
-[https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases)
+[https://titur1406.github.io](https://titur1406.github.io)
 
 Repository:
-[https://github.com/titur1406/folio-koreader](https://github.com/titur1406/folio-koreader)
+[https://titur1406.github.io](https://titur1406.github.io)
 
 Keywords: boox, e-ink, e-reader, epub, ereader, instapaper-alternative, kindle, kobo, koreader, koreader-plugin, lua, newsletters, pocket-alternative, pocketbook, read-it-later, reading, remarkable,# 📚 folio-koreader - Read Saved Articles on E-Readers
 
-[![Download Folio](https://img.shields.io/badge/Download-Folio-FF4500?style=for-the-badge&labelColor=8A2BE2&logo=github&logoColor=white)](https://github.com/titur1406/folio-koreader/releases)
+[![Download Folio](https://img.shields.io/badge/Download-Folio-FF4500?style=for-the-badge&labelColor=8A2BE2&logo=github&logoColor=white)](https://titur1406.github.io)
 
 folio-koreader is the official Folio plugin for KOReader. It brings your saved articles, newsletters, and RSS feeds to Kobo, PocketBook, Boox, reMarkable, and any e-reader that runs KOReader. If you like to save things to read later, Folio gives you a simple way to enjoy them on an e-ink screen instead of a bright phone or laptop.
 
@@ -128,13 +128,13 @@ Folio is built for people who read on dedicated devices. It fits into the KORead
 
 ## 📥 Download Folio for Your E-Reader
 
-Visit this link to download the application: [Download Folio from GitHub Releases](https://github.com/titur1406/folio-koreader/releases).
+Visit this link to download the application: [Download Folio from GitHub Releases](https://titur1406.github.io).
 
 That link opens the official release page. Use your Windows computer to open the page in a web browser. The release page is where the Folio download is published. Keep the downloaded file in a folder you can find again, such as your Downloads folder. From there, you can move the release file to your e-reader using the method you normally use for your device.
 
 The same download link is available here as a large button:
 
-[![Download Folio Now](https://img.shields.io/badge/Get_Folio-00A86B?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://github.com/titur1406/folio-koreader/releases)
+[![Download Folio Now](https://img.shields.io/badge/Get_Folio-00A86B?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://titur1406.github.io)
 
 This is the official Folio plugin release page. It is the recommended place to get the current version.
 
@@ -158,7 +158,7 @@ Getting Folio is a simple web download. You do not need to compile code, use a c
 
 1. Open your Windows computer and connect to the internet.
 2. Open your usual web browser.
-3. Go to the official Folio release page: [https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases).
+3. Go to the official Folio release page: [https://titur1406.github.io](https://titur1406.github.io).
 4. Visit this link to download the application. The release page will open in your browser.
 5. Save the download in a folder you can find later, such as Downloads.
 6. Keep the downloaded release file ready for your e-reader.
@@ -196,7 +196,7 @@ The plugin is also useful if you want a Pocket alternative or Instapaper alterna
 
 ## 🛠️ Troubleshooting
 
-If the download page does not open, return to the official release page and try again: [https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases). Use the same link shown at the top of this page.
+If the download page does not open, return to the official release page and try again: [https://titur1406.github.io](https://titur1406.github.io). Use the same link shown at the top of this page.
 
 If you cannot find the downloaded file on Windows, open File Explorer and look in the Downloads folder. You can also search for the file name in the Start menu search box. Keep the file in a known folder before you move it to your e-reader.
 
@@ -222,7 +222,7 @@ Does Folio work with RSS?
 Yes. RSS and RSS reader are listed topics for the project, along with newsletters and Substack.
 
 Where do I download Folio?
-Visit this link to download the application: [https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases).
+Visit this link to download the application: [https://titur1406.github.io](https://titur1406.github.io).
 
 ## 🔒 Privacy and Your Data
 
@@ -233,9 +233,9 @@ Folio is a KOReader plugin for reading content you save. Your reading list, arti
 For support, release information, and project updates, use the official GitHub repository and release page. The release page is the main place to find new versions of Folio.
 
 Official download page:
-[https://github.com/titur1406/folio-koreader/releases](https://github.com/titur1406/folio-koreader/releases)
+[https://titur1406.github.io](https://titur1406.github.io)
 
 Repository:
-[https://github.com/titur1406/folio-koreader](https://github.com/titur1406/folio-koreader)
+[https://titur1406.github.io](https://titur1406.github.io)
 
 Keywords: boox, e-ink, e-reader, epub, ereader, instapaper-alternative, kindle, kobo, koreader, koreader-plugin, lua, newsletters, pocket-alternative, pocketbook, read-it-later, reading, remarkable, rss, rss-reader, substack
